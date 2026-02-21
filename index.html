@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>book manager</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    
+    <div class="container">
+
+        <h1>Library Book Managment System</h1>
+
+        <div class="section">
+
+            <h3>Add New Book</h3>
+
+            <input type="text" id="addBook" placeholder="Enter Book Title">
+            <button onclick="Unshifting()">Add To Front (unshift)</button>
+            <button onclick="Push()">Add To End (push)</button>
+
+        </div>
+        <div class="section">
+
+            <h3>Remove Books</h3>
+            <button class="remove-btn" onclick="Shift()">Remove From Front (shift)</button>
+            <button class="remove-btn" onclick="Pop()">Remove From End (pop)</button>
+
+        </div>
+        <div class="section">
+
+            <h3>Current Book Shelf</h3>
+
+            <div id="bookList"></div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
